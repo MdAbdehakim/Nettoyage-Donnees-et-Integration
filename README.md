@@ -30,7 +30,7 @@ Le système suggère automatiquement des stratégies de nettoyage et offre des o
 
 1. Clonez ce dépôt :
    ```bash
-   git clone https://github.com/MdAbdehakim/Syst-me-Multi-Agent-pour-la-Gestion-des-Ressources-dans-un-Environnement-Big-Data.git
+   git clone https://github.com/MdAbdehakim/Nettoyage-Donnees-et-Integration.git
    ```
 2. Installez les dépendances requises :
    ```bash
